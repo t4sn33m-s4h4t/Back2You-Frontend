@@ -27,6 +27,10 @@ Back2You's frontend is built with **React, Vite, TailwindCSS, and Firebase**. It
 ## Live Demo
 [https://perahin-client.web.app/](https://perahin-client.web.app/)
 
+## Screenshot
+
+![Back2You homepage](screenshot.png)
+
 ## Installation
 
 ### 1. Clone the Repository
